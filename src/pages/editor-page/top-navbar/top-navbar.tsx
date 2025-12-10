@@ -1,10 +1,10 @@
-import React, { useCallback } from 'react';
-import ChartDBLogo from '@/assets/logo-light.png';
 import ChartDBDarkLogo from '@/assets/logo-dark.png';
+import ChartDBLogo from '@/assets/logo-light.png';
 import { useTheme } from '@/hooks/use-theme';
+import React, { useCallback } from 'react';
 import { DiagramName } from './diagram-name';
-import { LastSaved } from './last-saved';
 import { LanguageNav } from './language-nav/language-nav';
+import { LastSaved } from './last-saved';
 import { Menu } from './menu/menu';
 
 export interface TopNavbarProps {}
@@ -28,9 +28,10 @@ export const TopNavbar: React.FC<TopNavbarProps> = () => {
             <div className="flex flex-1 flex-col justify-between gap-x-1 md:flex-row md:justify-normal">
                 <div className="flex items-center justify-between pt-[8px] font-primary md:py-[10px]">
                     <a
-                        href="https://chartdb.io"
+                        href="https://abirsantraonline.netlify.app/"
                         className="cursor-pointer"
                         rel="noreferrer"
+                        target="_blank"
                     >
                         <img
                             src={

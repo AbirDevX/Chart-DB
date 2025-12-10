@@ -1,9 +1,4 @@
-import * as React from 'react';
-import { Slot } from '@radix-ui/react-slot';
-import type { VariantProps } from 'class-variance-authority';
-import { cva } from 'class-variance-authority';
-import { useIsMobile } from '@/hooks/use-mobile';
-import { cn } from '@/lib/utils';
+/* eslint-disable prettier/prettier */
 import { Button } from '@/components/button/button';
 import { Input } from '@/components/input/input';
 import { Separator } from '@/components/separator/separator';
@@ -21,7 +16,13 @@ import {
     TooltipProvider,
     TooltipTrigger,
 } from '@/components/tooltip/tooltip';
+import { useIsMobile } from '@/hooks/use-mobile';
+import { cn } from '@/lib/utils';
 import { ViewVerticalIcon } from '@radix-ui/react-icons';
+import { Slot } from '@radix-ui/react-slot';
+import type { VariantProps } from 'class-variance-authority';
+import { cva } from 'class-variance-authority';
+import * as React from 'react';
 import { useSidebar } from './use-sidebar';
 
 const SIDEBAR_COOKIE_NAME = 'sidebar_state';
@@ -768,8 +769,7 @@ SidebarMenuSubButton.displayName = 'SidebarMenuSubButton';
 
 export {
     Sidebar,
-    SidebarContent,
-    SidebarFooter,
+    SidebarContent, SidebarContext, SidebarFooter,
     SidebarGroup,
     SidebarGroupAction,
     SidebarGroupContent,
@@ -789,6 +789,6 @@ export {
     SidebarProvider,
     SidebarRail,
     SidebarSeparator,
-    SidebarTrigger,
-    SidebarContext,
+    SidebarTrigger
 };
+
